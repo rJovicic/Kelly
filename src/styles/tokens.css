@@ -1,0 +1,38 @@
+/* Kelly Grooming – Pink Editorial tokens */
+:root {
+  /* Palette (brief) */
+  --blush: #fff5f5;
+  --petal: #f2d5da;
+  --rose: #e7a8b7;
+  --raspberry: #c65378;
+  --plum: #542538;
+
+  /* Derived (kept inside the same hue family) */
+  --raspberry-text: #a53d66; /* #c65378 darkened for body-size text on blush: 5.6:1 */
+  --plum-soft: #6b3a4d; /* secondary text on light grounds, 7.6:1 on blush */
+  --on-plum: #fbe6ea; /* body text on plum, 11:1 */
+  --line: rgb(84 37 56 / 0.16);
+
+  --font-display: "Gloock", "Times New Roman", serif;
+  --font-body: "Albert Sans Variable", "Albert Sans", system-ui, sans-serif;
+
+  /* Type scale */
+  --fs-display: clamp(3.75rem, 11vw, 8rem);
+  --fs-h2: clamp(2.5rem, 5.4vw, 4rem);
+  --fs-h3: clamp(1.5rem, 2.4vw, 1.875rem);
+  --fs-lead: clamp(1.1875rem, 1.6vw, 1.4375rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9375rem;
+
+  /* Space + shape */
+  --gutter: clamp(20px, 5vw, 56px);
+  --maxw: 1240px;
+  --section-y: clamp(72px, 9vw, 136px);
+  --r-sm: 14px;
+  --r-md: 28px;
+  --r-lg: 44px;
+  --r-pill: 999px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-soft: 0 18px 40px -18px rgb(84 37 56 / 0.35);
+}
