@@ -3,7 +3,7 @@ name: Deploy demo to GitHub Pages
 # (public repo on a free plan, or a paid plan for private repos).
 on:
   push:
-    branches: [main]
+    branches: [main, claude/epic-newton-xpqueg]
   workflow_dispatch:
 
 permissions:
