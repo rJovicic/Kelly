@@ -27,7 +27,7 @@ export function Gallery() {
           {gallery.map((g, i) => (
             <Reveal as="li" key={g.src} delay={0.1 + i * 0.09} y={36}>
               <figure>
-                <img src={g.src} alt={g.alt} width={597} height={435} loading="lazy" />
+                <img src={g.src} alt={g.alt} width={g.w} height={g.h} loading="lazy" />
               </figure>
             </Reveal>
           ))}

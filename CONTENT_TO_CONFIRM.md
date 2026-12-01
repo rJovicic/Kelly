@@ -27,10 +27,13 @@ and `verified` fields in `src/content/site.ts`. Unconfirmed address/phone are de
 
 ## Imagery
 
-No real Kelly Grooming photography was reachable. All photos in `public/img/` are
-**stand-ins cropped from the supplied design mockup** (AI-style imagery, upscaled ~2–3×, so slightly soft).
-They must be replaced with the salon's own photos before launch. The gallery copy is deliberately neutral
-(no claims about specific clients). Replace files keeping names, or edit `src/content/site.ts`.
+Real, supplied by the owner: official logo (`logo*.webp`, background removed), a brown toy poodle and a Yorkshire terrier
+(hero, services, gallery tiles 1–2) and the groomer in the pink salon (About). The groomer is not named on the site;
+a framed certificate visible in the original photo is cropped out. **Please confirm the owner is happy for the groomer's photo to be public.**
+
+Still stand-ins (cropped from the design mockup, AI-style, upscaled): gallery tiles 3–4 only. Replace
+`public/img/gallery-3.webp` and `gallery-4.webp` (or edit `src/content/site.ts`) with real photos; salon interior and
+before/after pairs would be especially valuable.
 
 ## Other
 

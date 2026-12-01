@@ -1,9 +1,8 @@
 /* ---------- Logo ---------- */
-.logo { display: inline-flex; flex-direction: column; align-items: center; text-decoration: none; color: var(--plum); line-height: 1; }
-.logo__word { position: relative; font-family: var(--font-display); font-size: 2.55rem; letter-spacing: -0.03em; padding-top: 6px; }
-.logo__paw { position: absolute; width: 17px; height: 17px; top: -6px; right: -4px; color: var(--plum); }
-.logo__sub { font-size: .66rem; font-weight: 600; letter-spacing: .42em; margin-top: 4px; padding-left: .42em; }
-.logo--light, .logo--light .logo__paw { color: var(--blush); }
+.logo { display: inline-flex; line-height: 0; }
+.logo img { width: clamp(78px, 7vw, 100px); height: auto; transition: width .35s var(--ease-out); }
+.header.is-scrolled .logo img { width: 62px; }
+.footer .logo img { width: 120px; }
 
 /* ---------- Header ---------- */
 .header { position: fixed; inset: 0 0 auto 0; z-index: 50; transition: background-color .35s, box-shadow .35s, padding .35s; }
@@ -32,7 +31,6 @@
   .mobile-menu ul { display: grid; gap: 4px; }
   .mobile-menu li a { display: block; padding: 10px 0; text-decoration: none; font-family: var(--font-display); font-size: 2.4rem; line-height: 1.1; }
   .mobile-menu .btn { align-self: flex-start; }
-  .header.is-open .logo, .header.is-open .logo__paw { color: var(--blush); }
   .header.is-open .header__toggle { color: var(--blush); border-color: var(--blush); }
 }
 @keyframes menu-in { from { opacity: 0; transform: translateY(-12px); } }

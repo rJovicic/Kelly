@@ -6,7 +6,7 @@ export function Footer() {
   return (
     <footer className="footer on-plum">
       <div className="footer__bar wrap">
-        <Logo className="logo--light" />
+        <Logo light />
         <nav aria-label="Podnožje">
           <ul>
             {nav.map((n) => (

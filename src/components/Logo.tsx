@@ -1,16 +1,14 @@
-import { PawIcon } from "./Icons";
-
-/** Typographic wordmark: Gloock "Kelly" + tracked "GROOMING", paw over the y. */
-export function Logo({ className = "" }: { className?: string }) {
+/** Official Kelly Grooming logo (supplied artwork, transparent WebP).
+ *  `light` variant swaps the black line-art for blush so it reads on plum. */
+export function Logo({ className = "", light = false }: { className?: string; light?: boolean }) {
   return (
     <a className={`logo ${className}`} href="#top" aria-label="Kelly Grooming – početak stranice">
-      <span className="logo__word" aria-hidden>
-        Kelly
-        <PawIcon className="logo__paw" />
-      </span>
-      <span className="logo__sub" aria-hidden>
-        GROOMING
-      </span>
+      <img
+        src={light ? "img/logo-light.webp" : "img/logo.webp"}
+        width={360}
+        height={334}
+        alt=""
+      />
     </a>
   );
 }

@@ -26,11 +26,11 @@ export function Services() {
         transition={{ duration: 1.1, ease: [0.16, 1, 0.3, 1] }}
       >
         <img
-          src="img/maltese.webp"
-          width={660}
-          height={448}
+          src="img/services.webp"
+          width={1100}
+          height={1100}
           loading="lazy"
-          alt="Bijeli maltezer s ružičastom mašnicom i raskoračenim jezikom"
+          alt="Smeđi toy pudl nakon šišanja sjedi na stolu za grooming"
         />
       </m.div>
 

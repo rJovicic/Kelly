@@ -87,8 +87,8 @@ export const services: {
 ];
 
 export const gallery = [
-  { src: "img/gallery-1.webp", alt: "Pomeranac s urednom, pahuljastom dlakom u salonu" },
-  { src: "img/gallery-2.webp", alt: "Bijeli pudl s ružičastom ogrlicom nakon njege" },
-  { src: "img/gallery-3.webp", alt: "Jorkširski terijer s mašnicom u ružičastom interijeru" },
-  { src: "img/gallery-4.webp", alt: "Kovrčavi smeđi pas nakon šišanja" },
+  { src: "img/gallery-1.webp", w: 720, h: 900, alt: "Smeđi toy pudl s urednom frizurom nakon šišanja" },
+  { src: "img/gallery-2.webp", w: 720, h: 900, alt: "Jorkširski terijer s mašnicom nakon njege dlake" },
+  { src: "img/gallery-3.webp", w: 597, h: 435, alt: "Pomeranac s urednom, pahuljastom dlakom" },
+  { src: "img/gallery-4.webp", w: 597, h: 435, alt: "Bijeli pudl s ružičastom ogrlicom nakon njege" },
 ] as const;

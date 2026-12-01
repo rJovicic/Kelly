@@ -21,9 +21,9 @@ export function Hero() {
         <m.img
           style={{ y: imgY }}
           src="img/hero.webp"
-          width={924}
-          height={804}
-          alt="Kovrčavi smeđi pas s ružičastom mašnom odmara na mekanoj ružičastoj dekici"
+          width={1400}
+          height={1575}
+          alt="Jorkširski terijer nakon njege stoji na stolu za grooming ispred ružičastog zida"
           fetchPriority="high"
         />
       </m.div>

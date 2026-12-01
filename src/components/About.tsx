@@ -41,10 +41,10 @@ export function About() {
         >
           <img
             src="img/groomer.webp"
-            width={984}
-            height={560}
+            width={900}
+            height={1125}
             loading="lazy"
-            alt="Groomerica u ružičastoj uniformi šiša bijelog pudla na stolu za grooming"
+            alt="Groomerica u ružičastom Kelly Grooming salonu drži škare i češalj"
           />
         </m.figure>
       </div>
