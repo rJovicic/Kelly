@@ -3,6 +3,8 @@
 Premium "Pink Editorial" one-page site for **Kelly Grooming** (dog grooming salon & grooming academy, Pula, Croatia).
 This is an unofficial **design demo**; it does not touch the business's existing website or accounts.
 
+**Live demo:** https://rjovicic.github.io/Kelly/ (GitHub Pages, deployed by `.github/workflows/pages.yml`)
+
 **Stack:** Vite 8 · React 19 · TypeScript · [Motion](https://motion.dev) (`motion/react`, LazyMotion) · plain CSS with design tokens ·
 self-hosted fonts (Gloock, Albert Sans via Fontsource) · no runtime third-party requests.
 
