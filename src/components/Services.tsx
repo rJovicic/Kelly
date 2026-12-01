@@ -57,6 +57,13 @@ export function Services() {
                   onClick={() => setActive(s.id)}
                 >
                   <span className="service__disc">
+                    {on && (
+                      <m.span
+                        layoutId="service-ring"
+                        className="service__ring"
+                        transition={{ type: "spring", stiffness: 420, damping: 34 }}
+                      />
+                    )}
                     <Icon />
                   </span>
                   <span className="service__label">{s.title}</span>

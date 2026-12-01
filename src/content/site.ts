@@ -13,6 +13,8 @@
  * excluded from structured data. See CONTENT_TO_CONFIRM.md.
  */
 
+import type { GalleryItem } from "@/components/ui/image-gallery";
+
 export const SHOW_UNVERIFIED = import.meta.env.VITE_SHOW_UNVERIFIED !== "false";
 
 export const business = {
@@ -86,9 +88,37 @@ export const services: {
   },
 ];
 
-export const gallery = [
-  { src: "img/gallery-1.webp", w: 720, h: 900, alt: "Smeđi toy pudl s urednom frizurom nakon šišanja" },
-  { src: "img/gallery-2.webp", w: 720, h: 900, alt: "Jorkširski terijer s mašnicom nakon njege dlake" },
-  { src: "img/gallery-3.webp", w: 597, h: 435, alt: "Pomeranac s urednom, pahuljastom dlakom" },
-  { src: "img/gallery-4.webp", w: 597, h: 435, alt: "Bijeli pudl s ružičastom ogrlicom nakon njege" },
-] as const;
+export const gallery: GalleryItem[] = [
+  {
+    id: "toy-pudl",
+    title: "Toy pudl",
+    caption: "Šišanje i oblikovanje",
+    aspectRatio: 4 / 5,
+    src: "img/gallery-1.webp",
+    alt: "Smeđi toy pudl s urednom frizurom nakon šišanja",
+  },
+  {
+    id: "jorksirac",
+    title: "Jorkširski terijer",
+    caption: "Njega dlake",
+    aspectRatio: 4 / 5,
+    src: "img/gallery-2.webp",
+    alt: "Jorkširski terijer s mašnicom nakon njege dlake",
+  },
+  {
+    id: "pomeranac",
+    title: "Pomeranac",
+    caption: "Njega i sušenje",
+    aspectRatio: 597 / 435,
+    src: "img/gallery-3.webp",
+    alt: "Pomeranac s urednom, pahuljastom dlakom",
+  },
+  {
+    id: "bijeli-pudl",
+    title: "Bijeli pudl",
+    caption: "Kupanje i frizura",
+    aspectRatio: 597 / 435,
+    src: "img/gallery-4.webp",
+    alt: "Bijeli pudl s ružičastom ogrlicom nakon njege",
+  },
+];

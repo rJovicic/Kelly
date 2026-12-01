@@ -59,7 +59,9 @@
 .service { display: grid; justify-items: center; gap: 12px; width: 100%; background: none; border: 0; padding: 4px 0; }
 .service__disc { display: grid; place-items: center; width: clamp(68px, 7vw, 92px); aspect-ratio: 1; border-radius: 50%; background: var(--petal); color: var(--plum);
   transition: transform .35s var(--ease-out), background-color .3s, color .3s, box-shadow .3s; }
-.service__disc svg { width: 40%; height: 40%; }
+.service__disc { position: relative; }
+.service__disc svg { position: relative; width: 40%; height: 40%; }
+.service__ring { position: absolute; inset: -6px; border-radius: 50%; border: 2px solid var(--raspberry); pointer-events: none; }
 .service:hover .service__disc { transform: translateY(-4px); background: var(--rose); }
 .service.is-active .service__disc { background: var(--plum); color: var(--blush); box-shadow: var(--shadow-soft); }
 .service__label { font-size: var(--fs-small); font-weight: 600; text-align: center; line-height: 1.25; max-width: 11ch; }
@@ -72,7 +74,9 @@
   .services__content { padding-inline: var(--gutter); }
 }
 @media (max-width: 560px) {
-  .services__list { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 20px; }
+  .services__list { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px 0; }
+  .services__list > li { flex: 0 0 33.333%; }
+  .services__detail .btn { width: 100%; }
 }
 
 /* ================= ACADEMY ================= */
@@ -89,7 +93,7 @@
 .academy__badge svg { width: 34px; height: 34px; }
 .academy__card h3 { font-size: var(--fs-h3); }
 .academy__card-head p { color: var(--plum-soft); font-size: var(--fs-small); }
-.academy__steps { list-style: none; margin: 8px 0 0; display: grid; }
+.academy__steps { list-style: none; margin: 8px 0 0; padding: 0; display: grid; }
 .academy__steps li { display: grid; gap: 2px; padding-block: 20px; border-bottom: 1px solid var(--line); }
 .academy__steps li:last-child { border-bottom: 0; padding-bottom: 4px; }
 .academy__steps strong { font-family: var(--font-display); font-weight: 400; font-size: 1.35rem; }
@@ -101,13 +105,8 @@
 .gallery__grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: clamp(28px, 4vw, 64px); align-items: start; }
 .gallery__intro { display: grid; gap: 18px; justify-items: start; padding-top: clamp(0px, 4vw, 48px); }
 .gallery__text { font-family: var(--font-display); font-size: clamp(1.15rem, 1.7vw, 1.4rem); color: var(--raspberry-text); max-width: 20ch; line-height: 1.25; }
-.gallery__tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(10px, 1.6vw, 22px); align-items: start; }
-.gallery__tiles li:nth-child(even) { margin-top: clamp(24px, 4vw, 56px); }
-.gallery__tiles figure { margin: 0; overflow: hidden; border-radius: var(--r-md); aspect-ratio: 4 / 5; background: var(--petal); }
-.gallery__tiles img { width: 100%; height: 100%; object-fit: cover; transition: transform .8s var(--ease-out); }
-.gallery__tiles figure:hover img { transform: scale(1.04); }
+.gallery__component { min-width: 0; }
 @media (max-width: 960px) { .gallery__grid { grid-template-columns: 1fr; } .gallery__intro { padding-top: 0; } }
-@media (max-width: 560px) { .gallery__tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gallery__tiles li:nth-child(even) { margin-top: 28px; } }
 
 /* ================= CONTACT ================= */
 .contact { background: var(--petal); padding-block: var(--section-y); border-radius: clamp(36px, 6vw, 80px) clamp(36px, 6vw, 80px) 0 0; }
@@ -130,3 +129,12 @@
 .contact__region { position: relative; margin-top: 10px; font-weight: 600; letter-spacing: .02em; }
 @media (max-width: 880px) { .contact__grid { grid-template-columns: 1fr; } .contact__place { min-height: 260px; } }
 @media (max-width: 560px) { .contact__list > div { grid-template-columns: 1fr; gap: 4px; } }
+
+/* ================= SMALL PHONES ================= */
+@media (max-width: 560px) {
+  .hero__actions .btn, .academy__actions .btn, .contact__actions .btn { width: 100%; }
+  .hero__inner { padding-bottom: 8px; }
+  .contact__place { min-height: 220px; }
+  .academy__card-head { gap: 14px; }
+  .academy__badge { width: 56px; height: 56px; }
+}

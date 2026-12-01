@@ -7,6 +7,7 @@ This is an unofficial **design demo**; it does not touch the business's existing
 
 **Stack:** Vite 8 · React 19 · TypeScript · [Motion](https://motion.dev) (`motion/react`, LazyMotion) · plain CSS with design tokens ·
 self-hosted fonts (Gloock, Albert Sans via Fontsource) · no runtime third-party requests.
+The gallery uses the 21st.dev **Image Gallery** component (`@my/image-gallery`, vendored in `src/components/ui/`, MIT-style registry code), which needs Tailwind v4 – loaded as theme + utilities only (no preflight) in `src/styles/tailwind.css`, mapped to the Kelly palette.
 
 ```bash
 npm install
@@ -17,6 +18,7 @@ npm run preview    # serve dist/ on :4173
 # QA (needs Playwright + a running preview):
 node scripts/qa-screens.mjs   # screenshots at 1440/1024/768/390 + console/overflow check
 node scripts/qa-interact.mjs  # nav, mobile menu, service picker, links, a11y, reduced-motion
+node scripts/qa-mobile.mjs    # emulated iPhone: menu-while-scrolled regression, action bar, gallery lightbox, tap targets
 node scripts/make-og.mjs      # regenerate public/og.jpg
 ```
 

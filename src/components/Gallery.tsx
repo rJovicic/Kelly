@@ -1,4 +1,5 @@
 import { business, gallery } from "../content/site";
+import { ImageGallery } from "@/components/ui/image-gallery";
 import { ArrowIcon } from "./Icons";
 import { Reveal } from "./Reveal";
 
@@ -23,15 +24,17 @@ export function Gallery() {
           </Reveal>
         </div>
 
-        <ul className="gallery__tiles">
-          {gallery.map((g, i) => (
-            <Reveal as="li" key={g.src} delay={0.1 + i * 0.09} y={36}>
-              <figure>
-                <img src={g.src} alt={g.alt} width={g.w} height={g.h} loading="lazy" />
-              </figure>
-            </Reveal>
-          ))}
-        </ul>
+        {/* 21st.dev "Image Gallery" (@my/image-gallery): masonry tiles, shared-layout lightbox,
+            swipe / arrow-key paging, focus trap. Themed through src/styles/tailwind.css. */}
+        <ImageGallery
+          items={gallery}
+          layout="masonry"
+          columns={4}
+          minColumnWidth={150}
+          filterable={false}
+          label="Galerija fotografija"
+          className="gallery__component"
+        />
       </div>
     </section>
   );

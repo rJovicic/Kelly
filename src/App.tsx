@@ -1,4 +1,4 @@
-import { LazyMotion, MotionConfig, domAnimation } from "motion/react";
+import { LazyMotion, MotionConfig, domMax } from "motion/react";
 import { Header } from "./components/Header";
 import { Hero } from "./components/Hero";
 import { About } from "./components/About";
@@ -7,10 +7,11 @@ import { Academy } from "./components/Academy";
 import { Gallery } from "./components/Gallery";
 import { Contact } from "./components/Contact";
 import { Footer } from "./components/Footer";
+import { MobileBar } from "./components/MobileBar";
 
 export default function App() {
   return (
-    <LazyMotion features={domAnimation} strict>
+    <LazyMotion features={domMax} strict>
       <MotionConfig reducedMotion="user">
         <a className="skip-link" href="#main">
           Preskoči na sadržaj
@@ -25,6 +26,7 @@ export default function App() {
           <Contact />
         </main>
         <Footer />
+        <MobileBar />
       </MotionConfig>
     </LazyMotion>
   );

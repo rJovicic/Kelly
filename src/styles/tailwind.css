@@ -1,0 +1,18 @@
+/* Tailwind v4 – theme + utilities only (NO preflight), so it never resets the site's own CSS.
+   Used by the 21st.dev image-gallery component. Semantic tokens map onto the Kelly palette. */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@theme inline {
+  --color-background: var(--blush);
+  --color-foreground: var(--plum);
+  --color-card: var(--blush);
+  --color-muted: var(--petal);
+  --color-muted-foreground: var(--plum-soft);
+  --color-border: rgb(84 37 56 / 0.18);
+  --color-border-strong: rgb(84 37 56 / 0.35);
+  --color-primary: var(--plum);
+  --color-primary-foreground: var(--blush);
+  --color-ring: var(--raspberry);
+}
